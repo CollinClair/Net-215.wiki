@@ -40,19 +40,19 @@ Benefits: Standardization, modular design, easier troubleshooting, interoperabil
 
 OSI Model: Order and Basic Purpose of the 7 Layers
 
-Physical – Transmits raw bits over a medium
+1. Physical – Transmits raw bits over a medium
 
-Data Link – Handles error detection and MAC addressing
+2. Data Link – Handles error detection and MAC addressing
 
-Network – Handles routing and logical addressing (IP)
+3. Network – Handles routing and logical addressing (IP)
 
-Transport – Provides reliable delivery (TCP/UDP)
+4. Transport – Provides reliable delivery (TCP/UDP)
 
-Session – Manages sessions between applications
+5. Session – Manages sessions between applications
 
-Presentation – Translates, encrypts, compresses data
+6. Presentation – Translates, encrypts, compresses data
 
-Application – Provides network services to end-user apps
+7. Application – Provides network services to end-user apps
 
 Circuit Switching vs. Packet Switching
 Circuit Switching: Establishes a dedicated path (e.g., traditional telephone).
